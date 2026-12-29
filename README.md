@@ -18,3 +18,6 @@ By continuously learning from recurring breakdown patterns, ambient thermals, an
   - `POST /api/incidents` — Ingest failure reports and compute optimal backup failover.
   - `GET /api/predictive` — Retrieve live AI facility risk predictions and mitigations.
   - `GET /api/health` — Platform status, database heartbeat, and active campus telemetry.
+
+## Live Demo
+- Deployed on Vercel: [https://resq-jade-ten.vercel.app](https://resq-jade-ten.vercel.app)
